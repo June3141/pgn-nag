@@ -26,6 +26,6 @@ cognitive_complexity = "deny"
 too_many_lines = "deny"
 
 [dependencies]
-pgn-reader = "0.29"
+pgn-reader = "0.30"
 ratatui = "0.30"
 shakmaty = "0.30"
